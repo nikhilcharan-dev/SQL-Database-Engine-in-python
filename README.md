@@ -56,7 +56,7 @@ FROM <table_name>
 - You load the CSV once via command-line argument; all queries must use that name.
 - Example:
   ```bash
-  python mini_sql_engine.py data.csv
+  python engine.py data.csv
   ```
   Then:
   ```sql
@@ -97,7 +97,7 @@ FROM <table_name>
 ### 1. Run the Engine
 
 ```bash
-python mini_sql_engine.py path/to/your.csv
+python engine.py path/to/your.csv
 ```
 
 ### 2. Example Queries
